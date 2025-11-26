@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>com.terminal.nas-docs-sync</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/Users/terminal/backup_docs_to_nas.sh</string>
+    </array>
+
+    <!-- Run every 86400 seconds = 24 hours -->
+    <key>StartInterval</key>
+    <integer>86400</integer>
+
+    <!-- Also run once right after it's loaded -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Log files (optional, for debugging) -->
+    <key>StandardOutPath</key>
+    <string>/Users/terminal/Library/Logs/nas-docs-sync.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/terminal/Library/Logs/nas-docs-sync.err</string>
+  </dict>
+</plist>
